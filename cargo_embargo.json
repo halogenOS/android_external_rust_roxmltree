@@ -1,0 +1,19 @@
+{
+  "features": [
+    "default",
+    "positions",
+    "std"
+  ],
+  "min_sdk_version": "29",
+  "run_cargo": false,
+  "package": {
+    "roxmltree": {
+      "license_text": [
+        "LICENSE-APACHE"
+      ]
+    }
+  },
+  "workspace_excludes": [
+    "benchmark"
+  ]
+}
